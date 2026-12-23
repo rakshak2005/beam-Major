@@ -188,7 +188,7 @@ export function AppLayout() {
               </div>
               <div className="mt-2.5 flex items-center justify-between text-xs text-[#B8B8B0] pt-2 border-t border-[#181818]">
                 <span className="text-[11px] text-[#73736F]">Active Model</span>
-                <span className="font-mono text-[11px] font-semibold text-[#F5F5F0]">Gemini 3.1 Flash Lite</span>
+                <span className="font-mono text-[11px] font-semibold text-[#F5F5F0]">ROBERTA -&gt; BERT</span>
               </div>
             </div>
           </div>
